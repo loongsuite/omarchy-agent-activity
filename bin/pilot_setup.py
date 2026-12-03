@@ -19,15 +19,15 @@ import tempfile
 import time
 import urllib.request
 
-VERSION = "1.19.1"
+VERSION = "1.21.0"
 RELEASE_URL = f"https://github.com/alibaba/loongsuite-pilot/releases/download/v{VERSION}"
 ASSETS = {
     "installer.sh": (
         f"{RELEASE_URL}/installer.sh",
-        "b04d51b2e9d1a00de60646fa531206aa28e47833594202fe87cb0ab94b805138"),
+        "19aaa7228c584e89901dd18aed4fe86c1e15b9193066c398811e05b90e1f6459"),
     "pilot.tar.gz": (
         f"{RELEASE_URL}/loongsuite-pilot.tar.gz",
-        "7a37adf37b7139e412b3411e2cc0d9242753ce19aa411a76ca6a3403fdc2c0fb"),
+        "5f41bb0a86d3cb45501ef20a8dfd6f72aed15fbc0de4e51a0aae8c8d4fbbf3b4"),
 }
 
 

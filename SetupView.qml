@@ -98,7 +98,7 @@ Column {
   }
   Text {
     width: parent.width
-    text: "Supports Pilot 1.19.1. Upgrades and repairs remain manual. Existing configuration is preserved."
+    text: "Supports Pilot 1.21.0. Upgrades and repairs remain manual. Existing configuration is preserved."
     color: root.secondary; font.family: root.family; font.pixelSize: 11 * root.unit; wrapMode: Text.Wrap
   }
 }
